@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "cover": "/og/home-zh.jpg",
+  "tagline": "答案会变，问题留着。",
+  "description": "Will.OPC 的个人网站，在这里看看他最新博客吧。",
+  "screenshots": [
+    "/yipa/shot-1.webp",
+    "/yipa/shot-2.webp",
+    "/yipa/shot-3.webp"
+  ],
+  "developer": {
+    "name": "Will.OPC"
+  },
+  "tags": [
+    {
+      "slug": "personal-site",
+      "name": "个人网站"
+    },
+    {
+      "slug": "writing",
+      "name": "写作"
+    }
+  ],
+  "price": {
+    "kind": "free"
+  }
+}
