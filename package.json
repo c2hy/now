@@ -11,6 +11,7 @@
     "preview": "node scripts/run.mjs preview",
     "test": "playwright test",
     "test:analytics": "playwright test --config playwright.analytics.config.ts",
+    "yipa:icon": "node scripts/yipa-icon.mjs",
     "yipa:shots": "node scripts/yipa-shots.mjs"
   },
   "repository": {
