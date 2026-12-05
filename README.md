@@ -38,7 +38,7 @@ npm run build          # 正式构建，排除所有 sample / draft 内容
 - `src/utils/og.ts`、`src/pages/og/`：构建时生成 1200×630 的中英文站点与文章 OG PNG；首页分享图按语言各一张：`public/og/home-en.jpg` 与 `public/og/home-zh.jpg`（中英同画、纸色区问句取自首页第一段，JPG 各控制在 200KB 内），由 `scripts/og-home.mjs` 生成，文案改动后重跑脚本与构建。文章可通过 frontmatter 的 `cover` 覆盖默认文字版式。
 - 项目可通过 `seoTitle` 覆盖页面与 OG 标题，通过 `ogImage` 指定分享图。图片尺寸由项目元数据声明，构建校验会核对图片实际尺寸与 `og:image:type`；Tablow 项目图为 1200×600。标题、摘要和正文应一起维护，准确描述已有功能及会员限制。
 - 站点图标：`public/avatar.svg` 是唯一的矢量品牌图标（页面 favicon、结构化数据共用）；`public/favicon.ico`（16/32）与 `public/apple-touch-icon.png`（180）由它用 sharp 栅格化生成，覆盖不支持 SVG 图标的浏览器、收藏夹与 iOS 主屏。
-- Yipa 上架资料：`public/.well-known/yipa.json` 是作品清单，图标是 `public/yipa/icon.png`（由 `npm run yipa:icon` 从 `avatar.svg` 生成，1:1，只用于方形缩略图），封面复用 `public/og/home-zh.jpg`（用于发现卡与详情横幅），正文截图在 `public/yipa/shot-{1,2,3}.webp`（首页、文章、作品）。截图由 `npm run yipa:shots` 按 390×672@2 实拍线上站点生成；改版后可传本地预览地址覆盖，如 `node scripts/yipa-shots.mjs http://localhost:4321`。
+- Yipa 上架资料：`public/.well-known/yipa.json` 是作品清单，图标是 `public/yipa/icon.png`（由 `npm run yipa:icon` 从 `avatar.svg` 生成，1:1，只用于方形缩略图），发现卡封面复用 `public/og/home-zh.jpg`，详情页头图是 `public/yipa/background.jpg`（由 `npm run yipa:background` 从首页画作裁出，无文字），正文截图在 `public/yipa/shot-{1,2,3}.webp`（首页、文章、作品）。截图由 `npm run yipa:shots` 按 390×672@2 实拍线上站点生成；改版后可传本地预览地址覆盖，如 `node scripts/yipa-shots.mjs http://localhost:4321`。
 
 标记为 `sample` / `draft` 的内容仅由 `dev` / `build:preview` 显式开启，`build` 强制关闭（当前没有此类内容）。当前默认允许搜索引擎收录；如需让预览或测试部署不被收录，可明确设置 `PUBLIC_INDEXING_ENABLED=false`。
 

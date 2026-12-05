@@ -2,6 +2,7 @@
   "version": 1,
   "icon": "/yipa/icon.png?v=1",
   "cover": "/og/home-zh.jpg",
+  "background": "/yipa/background.jpg?v=1",
   "tagline": "答案会变，问题留着。",
   "description": "Will.OPC 的个人网站，在这里看看他最新博客吧。",
   "screenshots": [
