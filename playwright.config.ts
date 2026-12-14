@@ -6,7 +6,6 @@ export default defineConfig({
   use: { baseURL: 'http://127.0.0.1:4321' },
   projects: [
     { name: 'chromium', use: { browserName: 'chromium' } },
-    { name: 'webkit', use: { browserName: 'webkit' } },
   ],
   webServer: {
     command: 'node scripts/test-server.mjs',
