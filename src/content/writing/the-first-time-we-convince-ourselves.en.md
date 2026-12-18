@@ -36,7 +36,3 @@ I used to think records were mainly so I'd remember later—what I'd done, how I
 What matters is usually not any single entry. It's noticing, some time later, that the same thing has come back. Only then can I confirm it: so it wasn't an accident.
 
 A record can tell me it came back. It can't tell me why. That still takes a separate look.
-
-## Related reading
-
-- [Some Things Are Worth Remembering, But Not Necessarily Worth Improving](/notes/remember-not-improve)

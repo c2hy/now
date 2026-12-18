@@ -138,11 +138,11 @@ test('language navigation preserves context and all projects remain reachable', 
   await expect(page).toHaveURL('/zh/projects/tablow');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('橘小记');
   for (const [route, names] of [
-    ['/projects', ['Yipa', 'Huddle', 'Tablow']],
-    ['/zh/projects', ['Yipa', '泡泡留言板', '橘小记']],
+    ['/projects', ['Yipa', 'Ambered', 'Huddle', 'Tablow', 'Christmas Tree Studio']],
+    ['/zh/projects', ['Yipa', 'Ambered', '泡泡留言板', '橘小记', '圣诞树工作室']],
   ] as const) {
     await page.goto(route);
-    await expect(page.locator('.gallery-project')).toHaveCount(3);
+    await expect(page.locator('.gallery-project')).toHaveCount(5);
     for (const name of names) {
       const card = page.getByRole('link', { name, exact: true });
       await card.scrollIntoViewIfNeeded();
@@ -211,7 +211,7 @@ test('top navigation opens writing and the article language switch preserves the
   await page.goto('/zh/');
   await page.locator('[data-analytics-placement="nav_writing"]').click();
   await expect(page).toHaveURL('/zh/notes');
-  await expect(page.locator('[data-writing-item]')).toHaveCount(8);
+  await expect(page.locator('[data-writing-item]')).toHaveCount(9);
   await page
     .locator(
       '[data-analytics-placement="note_item"][href="/zh/notes/schools-and-learning-for-ourselves"]',
@@ -251,6 +251,8 @@ test('all page types fit supported widths and retain readable content', async ({
       '/zh/projects/yipa',
       '/projects/bubbles',
       '/zh/projects/tablow',
+      '/projects/ambered',
+      '/zh/projects/xmas-tree-studio',
       '/zh/notes/why-i-cant-read-your-yipa-notes',
       '/notes/why-i-cant-read-your-yipa-notes',
       '/zh/notes/schools-and-learning-for-ourselves',
@@ -282,47 +284,20 @@ test('all page types fit supported widths and retain readable content', async ({
   }
 });
 
-test('related writing, author and product links preserve the reading language', async ({
+test('article bodies and about keep product names as plain text', async ({
   page,
 }) => {
-  for (const { prefix, privacyTitle, tablow } of [
-    {
-      prefix: '',
-      privacyTitle: 'Why Even I Can’t Read What You Write in Yipa',
-      tablow: 'Tablow',
-    },
-    {
-      prefix: '/zh',
-      privacyTitle: '为什么连我自己也看不到你在 Yipa 里写了什么',
-      tablow: '橘小记',
-    },
-  ]) {
+  for (const prefix of ['', '/zh']) {
     await page.goto(`${prefix}/notes/why-i-cant-read-your-yipa-notes`);
-    await page
-      .locator('main .prose')
-      .getByRole('link', { name: 'Yipa', exact: true })
-      .click();
-    await expect(page).toHaveURL(`${prefix}/projects/yipa`);
-    await page
-      .locator('main .prose')
-      .getByRole('link', { name: privacyTitle, exact: true })
-      .click();
-    await expect(page).toHaveURL(
-      `${prefix}/notes/why-i-cant-read-your-yipa-notes`,
+    // 正文里不再埋 SEO 用的站内跳转：产品名是普通文字，延伸阅读段落已移除。
+    await expect(page.locator('main .prose a[href^="/"]')).toHaveCount(0);
+    await expect(page.locator('main .prose')).not.toContainText(
+      'Related reading',
     );
-    await page.locator('a[rel="author"]').click();
-    await expect(page).toHaveURL(`${prefix}/about`);
-    // 关于页已改为独立的 .about-body 版式（不再复用阅读页 .prose），
-    // 产品内链仍在正文段落里，因此这里按当前容器定位。
-    await page
-      .locator('main .about-body')
-      .getByRole('link', { name: tablow, exact: true })
-      .click();
-    await expect(page).toHaveURL(`${prefix}/projects/tablow`);
-    await page.goto(`${prefix}/notes`);
-    await expect(
-      page.locator('[data-writing-item] .entry-description'),
-    ).toHaveCount(7);
+    await expect(page.locator('main .prose')).not.toContainText('延伸阅读');
+    await expect(page.locator('a[rel="author"]')).toHaveCount(0);
+    await page.goto(`${prefix}/about`);
+    await expect(page.locator('main .about-body a')).toHaveCount(0);
   }
 });
 

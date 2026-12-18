@@ -1,24 +1,27 @@
 ---
 name: 'Yipa'
-seoTitle: 'Yipa — Private AI Journal with End-to-End Encryption'
-statement: 'Recording is more than recording.'
-description: 'An AI-native private journal with end-to-end encryption. Record freely, then choose whether AI helps you explore patterns in your own notes.'
+seoTitle: 'Yipa — A bookshelf of good small works, open in a tap'
+statement: 'Small works, light apps. Open and see.'
+description: 'Yipa is a bookshelf of good small works. Small works and light apps, open in a tap — only a few things on the shelf. This site is on it too.'
 year: 2026
 order: 0
 featured: true
 status: 'active'
 hero:
-  {
-    'src': '/images/projects/yipa-landscape-en.png',
-    'alt': 'Yipa landscape graphic with an English timeline screenshot',
-    'width': 2400,
-    'height': 1260,
-  }
-cover:
-  src: /images/project-covers/yipa-v1.webp
-  alt: Traces on translucent sheets gradually overlap
+  src: /images/projects/yipa-landscape-en.png
+  alt: 'Yipa bookshelf graphic with an English work page screenshot'
+  width: 2400
+  height: 1260
+ogImage:
+  src: /images/project-covers/yipa-shelf-v1.webp
+  alt: 'Monet, Le bassin d’Argenteuil — a painting on the Yipa bookshelf'
   width: 1200
-  height: 800
+  height: 600
+cover:
+  src: /images/project-covers/yipa-shelf-v1.webp
+  alt: 'Monet, Le bassin d’Argenteuil — sailboats on the river'
+  width: 1200
+  height: 600
 links:
   - label: 'Website'
     href: 'https://yipa.willopc.com'
@@ -34,29 +37,22 @@ slug: 'yipa'
 translationKey: 'yipa'
 ---
 
-## Why I made this
+## A bookshelf of good small works
 
-After AI arrived, understanding what we write down will be an enormous gold mine. But it has a precondition: people first need to feel safe writing down their most honest selves.
+Small works, light apps. Open and see. Yipa is now a bookshelf with only a few things on it: small, self-contained pieces you can open right away, without hunting through a marketplace.
 
-That safety shouldn't rest on "trust me, I won't look," but on "I can't see it." In Yipa, every record is end-to-end encrypted before it leaves your device; the server stores only ciphertext, and even I can't read what you've written. That is the highest level of security a private journal can offer.
+Every work on the shelf has its own page — a line about what it is, a few screenshots, and a short introduction. Open it when you're curious; keep it in your collection if it fits.
 
-With that in place, if you're willing, AI can then read your records and help you find what you might have missed.
+This site is on the shelf too. Open Will.OPC in Yipa and you'll find the same works and notes that are here. The shelf and the site point to the same place.
 
-Write it down first, without rushing to explain. Some things are hard to put into words and not meant for anyone else; only when you look back do you notice they keep coming back.
+## From a journal to a bookshelf
 
-## What it became
+Yipa began as a journal: write down the days and thoughts, end-to-end encrypted, readable only by you. Later I turned the things I had worked through — and the ones I hadn't — into notes, and made small ideas into works. They needed somewhere to sit together and be opened in a tap.
 
-Start with something that just happened, or with how you feel right now. Notes line up along a timeline for looking back later: which thoughts keep returning, which changes are happening slowly.
+That somewhere is the bookshelf. Old records still live in the app and can be viewed or exported under "Retired"; Yipa has moved on to become the entry point for these works.
 
-AI analysis is for reference; it doesn't decide who you are. Yipa is not a personality test and offers no diagnosis.
+## What I care about
 
-## Selected details
-
-- The highest level of privacy: end-to-end encryption—not even the developer can read your records.
-- Write whenever you want, without asking every note for a conclusion.
-- Whether AI reads your records is up to you.
-- Recording is more than recording.
-
-## Related writing
-
-[Why Even I Can’t Read What You Write in Yipa](/notes/why-i-cant-read-your-yipa-notes)
+- Only things I've made and am happy to keep on the shelf.
+- Everything opens directly — no install, no sign-up, no searching.
+- Small works, but clear descriptions: what it is, who it's for, how to open it.

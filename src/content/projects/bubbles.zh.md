@@ -44,7 +44,3 @@ translationKey: 'bubbles'
 - 分享的单位是空间：一个空间，装一种关系。
 - 可以加入不同的空间，和不同的人聊各自熟悉的事。
 - 分享过的日常会留下来，方便大家评论和回看。
-
-## 相关记录
-
-[做独立开发以后，我慢慢知道了什么值得做](/zh/notes/what-indie-development-taught-me)

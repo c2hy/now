@@ -1,7 +1,7 @@
 ---
 locale: en
 title: Answers change. The questions stay.
-description: Will.OPC (willopc) is Will's personal site. An independent developer in Shanghai building Yipa, Huddle, and Tablow with AI, and writing about what he learns.
+description: Will.OPC (willopc) is Will's personal site. An independent developer in Shanghai building Yipa, Ambered, Huddle, and Tablow with AI, and writing about what he learns.
 imprint: 'Now that AI is here, what is still worth doing, remembering, believing in, and holding on to?'
 intro: "I'm Will, an independent developer in Shanghai. I write about problems I run into in everyday life, and sometimes I build software to solve them."
 # 备查：未采用的方向 1，不参与渲染
@@ -13,6 +13,6 @@ Before going independent, I wrote code for many years, working my way up from ju
 
 So when something looks obvious now, I've gotten into the habit of asking: does it really have to work this way? Not to pick fights. It's just that when an answer is that common, I want to know why it held in the first place, and whether it still does. AI deserves extra caution here—it hands you a well-reasoned analysis within minutes, and it feels like understanding. Most of the time it's only a nicer explanation.
 
-There's no shortcut to understanding. You put the judgment out there and see what actually happens. This site holds the [products](/projects) I make, and the [notes](/notes) I write along the way. Some turned out right, some wrong. They all stay.
+There's no shortcut to understanding. You put the judgment out there and see what actually happens. This site holds the products I make, and the notes I write along the way. Some turned out right, some wrong. They all stay.
 
 Answers change. The questions stay. That's what this website keeps a record of.

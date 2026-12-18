@@ -4,10 +4,14 @@
 
 ## 当前素材与生成方式
 
-- Yipa：`public/images/project-covers/yipa-v1.webp`，中英文共用，下方保留生成提示词。
+- Yipa：`public/images/project-covers/yipa-shelf-v1.webp`，中英文共用。Yipa 转为作品书架后，封面改用作品清单头图 `public/yipa/background.jpg`（莫奈《阿让特伊的池塘》，公有领域画作，无文字）居中裁成 2:1，再输出 1200×600 WebP；同时也是详情页 OG 图。旧封面 `yipa-v1.webp` 保留作历史素材，不再引用。
 - 泡泡留言板 / Huddle：`public/images/project-covers/bubbles-v1.webp`，中英文共用，下方保留生成提示词。
 - 橘小记 / Tablow：`public/images/project-covers/tablow-2.1.1-last-time-{zh,en}.webp`，1200×600、WebP quality 94。
+- Ambered：`public/images/project-covers/ambered-v1.webp`，1200×600 WebP，原创概念封面：摊开的日记本、一张旧照片与一枚琥珀色落叶，暖色留白静物。
+- 圣诞树工作室 / Christmas Tree Studio：`public/images/project-covers/xmas-tree-studio-v1.webp`，1200×600 WebP，原创概念封面：夜色中的冰晶圣诞树，缀暖色灯串。
 - Tablow 分享图：`public/images/projects/tablow-2.1.1-last-time-{zh,en}.png`，1200×600 PNG。
+
+Ambered 与圣诞树工作室的封面由 AI 生成 1536×1024 图后居中裁成 2:1（分别取纵向偏移 200px 与 128px），缩放为 1200×600 并以 WebP quality 94 输出；两图无文字、无标志，名称与说明由页面 HTML 承载。
 
 Tablow 使用与当前产品界面对应的商店横版素材（换床单记录卡片与日期回查承诺），当前来源为 `../productions/products/tablow/assets/batches/2026-10-16-last-time-horizontal-v1/{zh,en}/google-play-1024x500.png`。画廊显示比例为 2:1：原图居中裁成 1000×500，再输出 1200×600 PNG 与 WebP，保留文案和真实记录卡片主体。
 

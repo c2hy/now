@@ -44,7 +44,3 @@ What Huddle tries to preserve is not the scale of a feed, but the sense of who a
 - The unit of sharing is a space: one space, one relationship.
 - Join different spaces, each with its own people and shared history.
 - Posts stay in the space, ready for replies and revisits.
-
-## Related writing
-
-[What Indie Development Has Taught Me](/notes/what-indie-development-taught-me)

@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-打开终端显示的地址（默认 http://localhost:4321）。英文首页 `/`，中文首页 `/zh/`。Writing、Projects 和 About 均可浏览；三个项目与七篇文章各有中英文详情。
+打开终端显示的地址（默认 http://localhost:4321）。英文首页 `/`，中文首页 `/zh/`。Writing、Projects 和 About 均可浏览；五个项目与九篇文章各有中英文详情。
 
 需要 Node.js 22.12 或更新版本。Astro 7 的开发服务在后台运行，可使用 `npm run dev -- stop` 停止。
 
@@ -23,7 +23,7 @@ npm test               # Chromium / WebKit 页面与响应式检查，自动启�
 npm run build          # 正式构建，排除所有 sample / draft 内容
 ```
 
-首次运行浏览器测试需 `npx playwright install chromium webkit`。
+浏览器测试复用全局安装的 Playwright 与系统浏览器，不需要在项目里重复安装浏览器或下载 chromium。
 
 ## 内容与样式
 
@@ -34,7 +34,7 @@ npm run build          # 正式构建，排除所有 sample / draft 内容
 - `src/i18n/index.ts`：双语界面文案与路径工具。
 - `src/styles/global.css`：Tailwind 4 主题（浅色与夜间两套色彩变量）、全局样式与正文排版。拉丁文不再打包 webfont，按平台落到系统字（Windows 优先 Segoe UI Variable Text / Segoe UI，macOS 为 -apple-system / Helvetica Neue）；英文连续正文优先 Sitka Text，缺失时回落到 Georgia。中文使用自托管子集，运行时不发外部字体请求，全部 `font-display: swap`：正文黑体 `sans-sc-300.woff2` / `sans-sc-400.woff2`（正文 300、界面 400），h1 与页头字标用 `serif-sc-display-400.woff2` 局部子集，`serif-sc-400.woff2` 仅作标题衬线后备。子集由 `scripts/subset-fonts.mjs` 生成，字符表在同目录的 `subset-chars.txt` 与 `display-chars.txt`。
 - 作品列表的首张封面优先加载，后续封面保持懒加载。
-- `public/images/`：项目配图。`public/images/projects/` 保存各项目中英文宽幅配图，作品未配置 `cover` 时作为画廊回退；`public/images/project-covers/` 保存画廊封面，其中 Tablow 使用随版本更新的产品素材，其他作品使用原创概念封面，生成方式见 `docs/project-covers.md`。
+- `public/images/`：项目配图。`public/images/projects/` 保存各项目中英文宽幅配图，作品未配置 `cover` 时作为画廊回退；`public/images/project-covers/` 保存 2:1 画廊封面，其中 Tablow 使用随版本更新的产品素材，Yipa 用 `public/yipa/background.jpg`（Yipa 作品清单头图）裁出，Ambered 与圣诞树工作室使用原创概念封面，生成方式见 `docs/project-covers.md`。
 - `src/utils/og.ts`、`src/pages/og/`：构建时生成 1200×630 的中英文站点与文章 OG PNG；首页分享图按语言各一张：`public/og/home-en.jpg` 与 `public/og/home-zh.jpg`（中英同画、纸色区问句取自首页第一段，JPG 各控制在 200KB 内），由 `scripts/og-home.mjs` 生成，文案改动后重跑脚本与构建。文章可通过 frontmatter 的 `cover` 覆盖默认文字版式。
 - 项目可通过 `seoTitle` 覆盖页面与 OG 标题，通过 `ogImage` 指定分享图。图片尺寸由项目元数据声明，构建校验会核对图片实际尺寸与 `og:image:type`；Tablow 项目图为 1200×600。标题、摘要和正文应一起维护，准确描述已有功能及会员限制。
 - 站点图标：`public/avatar.svg` 是唯一的矢量品牌图标（页面 favicon、结构化数据共用）；`public/favicon.ico`（16/32）与 `public/apple-touch-icon.png`（180）由它用 sharp 栅格化生成，覆盖不支持 SVG 图标的浏览器、收藏夹与 iOS 主屏。
@@ -48,7 +48,7 @@ npm run build          # 正式构建，排除所有 sample / draft 内容
 
 全站 JSON-LD 用同一个 `WebSite` 标识声明 `name: Will.OPC`、`alternateName: willopc`，并关联作者 `Person`、已确认的社交主页和文章。中英文页面提供独立 canonical、互相对应的 hreflang 和英文 `x-default`，三者与 sitemap 的 URL 保持一致：语言首页为 `/`、`/zh/`，其他内容路径不带末尾斜杠。`/sitemap.xml` 包含全部已发布内容，`/robots.txt` 声明其地址。404 页面始终为 `noindex`。正式构建会校验这些关联、品牌关键词和元信息。
 
-文章页显示链接到同语言 About 的作者署名，列表展示文章摘要；文章和作品正文中的延伸阅读使用同语言站内链接。维护内容时应一并核对相关链接；新增实质内容或链接后用真实的 `updatedAt` 更新文章修改日期，保留原始 `publishedAt`。产品的 `seoTitle` 描述类型与用途，文章可通过 `seoTitle` 提供简洁搜索标题，同时保留正文原题。
+文章页展示纯文本作者署名与日期，列表展示文章摘要。正文不埋站内互链：作品与文章不互相指向，About 页的产品名和首页的产品、文章入口都是普通文字，不为了 SEO 在页面间绕来绕去。读者从导航进入作品与文章列表，再从列表进入详情；作品详情只保留官网与商店外链。维护内容时不必再核对延伸阅读链接；新增实质内容后用真实的 `updatedAt` 更新文章修改日期，保留原始 `publishedAt`。产品的 `seoTitle` 描述类型与用途，文章可通过 `seoTitle` 提供简洁搜索标题，同时保留正文原题。
 
 发布到 `https://willopc.com` 后，在已验证的搜索引擎站长平台提交 `https://willopc.com/sitemap.xml`，并对 `/`、`/zh/`、`/about`、`/zh/about` 请求重新抓取。Google Search Console 可使用「网址检查」核对线上 HTML 和索引状态。代码校验确认的是可抓取内容与品牌信号；实际收录、排名和生效时间由搜索引擎决定。
 
@@ -59,7 +59,7 @@ Mixpanel 仅在配置 public project token 的正式构建中启用；开发与 
 ## 正式发布前
 
 1. 核对中英文开篇文章、About 和个人信息；核对文章与发布日期。
-2. 核对展示的产品界面与发布版本是否一致，并补充 Huddle 已确认的公开入口；Yipa 与 Tablow 已接入官网和商店链接。
+2. 核对展示的产品界面与发布版本是否一致，并补充 Huddle 已确认的公开入口；Yipa、Tablow、Ambered 与圣诞树工作室已接入官网或商店链接。
 3. 维护已确认的社交链接与邮箱；未配置的渠道不显示。
 4. 配置 Mixpanel public project token 与正式部署，并在上线后检查 `$mp_web_page_view`、`product_viewed`、`store_clicked` 和 `link_clicked` 是否到达项目。
 

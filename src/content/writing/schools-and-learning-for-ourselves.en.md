@@ -47,7 +47,3 @@ Schools need to find society's next genius.
 For the rest of us, who may never turn out to be that outlier, the age of AI may offer a new opportunity. We can begin answering a different question sooner, instead of waiting for an institution to tell us what to learn next:
 
 What do I need to learn to do the things I actually want to do?
-
-## Related reading
-
-- [Does it really have to work this way?](/notes/does-it-really-have-to-work-this-way)

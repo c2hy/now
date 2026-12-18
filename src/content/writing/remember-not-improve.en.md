@@ -56,7 +56,3 @@ Plans still work, and I'll keep making them. I just don't treat one unplanned de
 Writing things down doesn't have to be an audit of myself. Most of the time I'm just keeping a record, so that much later I can look back and see how those days actually went.
 
 What I keep now is why I couldn't get up that day, why I didn't want to sleep during that stretch. Not another unchecked box.
-
-## Related reading
-
-- [The first time something happens, we’re very good at convincing ourselves](/notes/the-first-time-we-convince-ourselves)

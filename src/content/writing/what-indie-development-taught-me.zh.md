@@ -53,7 +53,3 @@ translationKey: 'what-indie-development-taught-me'
 如果年龄真带来了什么优势，我现在觉得未必是经验，可能只是做错过足够多次之后，对接下来把时间放在哪里，会比以前谨慎一点。
 
 对独立开发来说，这也许比多会一种技术更有用。
-
-## 延伸阅读
-
-- [事情真的必须这样吗？](/zh/notes/does-it-really-have-to-work-this-way)

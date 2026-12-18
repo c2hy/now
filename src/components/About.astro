@@ -1,18 +1,9 @@
 ---
-import { contentPath, type Locale } from '../i18n';
+import { type Locale } from '../i18n';
 import { about } from '../data/about';
 import { profile, social } from '../data/profile';
 const { locale } = Astro.props as { locale: Locale };
 const content = about[locale];
-const productNames: Record<string, string> = {
-  Yipa: 'yipa',
-  Huddle: 'bubbles',
-  Tablow: 'tablow',
-  泡泡留言板: 'bubbles',
-  橘小记: 'tablow',
-};
-const productParts = (text: string) =>
-  text.split(/(Yipa|Huddle|Tablow|泡泡留言板|橘小记)/g);
 // 与首页渠道行同一套标签规则：英文页用 labelEn，避免出现中文频道名。
 const channelLabel = (channel: (typeof social)[number]) =>
   locale === 'zh' ? channel.label : (channel.labelEn ?? channel.label);
@@ -44,23 +35,7 @@ const contact =
       content.sections.map((section) => (
         <section class="about-section">
           <h2>{section.title}</h2>
-          {section.paragraphs.map((text) => (
-            <p>
-              {productParts(text).map((part) =>
-                productNames[part] ? (
-                  <a
-                    href={contentPath(locale, 'projects', productNames[part])}
-                    data-analytics-placement="about_product"
-                    data-analytics-product={productNames[part]}
-                  >
-                    {part}
-                  </a>
-                ) : (
-                  part
-                ),
-              )}
-            </p>
-          ))}
+          {section.paragraphs.map((text) => <p>{text}</p>)}
         </section>
       ))
     }

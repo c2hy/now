@@ -22,7 +22,7 @@ export const ui = {
     siteIntro:
       'Will’s observations, experiments, and changes of mind. An independent developer in Shanghai, exploring technology and everyday life.',
     aboutIntro:
-      'Will.OPC (willopc) is independent developer Will’s site. He builds Yipa, Huddle, and Tablow in Shanghai, and writes down what he hasn’t figured out.',
+      'Will.OPC (willopc) is independent developer Will’s site. He builds Yipa, Ambered, Huddle and Tablow in Shanghai, and writes down what he hasn’t figured out.',
     writing: 'Writing',
     projects: 'Projects',
     about: 'About',
@@ -34,7 +34,7 @@ export const ui = {
     notesIntro:
       'Observations from daily life, technical notes, and things I learn while building products. Some are worked through; others are still open questions.',
     projectsIntro:
-      'A few products I’ve built: remembering the last time, sharing with people you know, and keeping a private record.',
+      'A few things I’ve built: a bookshelf for small works, a private journal, sharing with people you know, remembering the last time, and designing a tree.',
     indexLabel: 'Site index',
     now: 'Now',
     nowSummary: 'One person, plus AI, carrying products from end to end: ',
@@ -44,7 +44,7 @@ export const ui = {
     siteIntro:
       'Will 的个人网站。在上海做独立开发，喜欢多问一句为什么，也会自己动手试试。这里有作品，有日常，还有做过之后才明白的事。',
     aboutIntro:
-      'Will.OPC（willopc）是独立开发者 Will 的网站。他在上海一个人做 Yipa、泡泡留言板和橘小记，也写下试过之后才明白的事。',
+      'Will.OPC（willopc）是独立开发者 Will 的网站。他在上海一个人做 Yipa、Ambered、泡泡留言板和橘小记，也写下试过之后才明白的事。',
     writing: '文章',
     projects: '作品',
     about: '关于',
@@ -56,7 +56,7 @@ export const ui = {
     notesIntro:
       '生活里的观察，技术上的记录，做产品时想明白或没想明白的事。都先记下来，过段时间再回头看看。',
     projectsIntro:
-      '这是我做的几个产品。起点都很日常：想记住上一次，想和熟悉的人分享生活，也想慢慢看清自己。',
+      '这是我做的几件东西：一个放小作品的书架，一本私人的日常记录，和熟悉的人分享生活的小空间，记住上一次的小工具，还有一棵可以自己设计的树。',
     indexLabel: '站点索引',
     now: '现在',
     nowSummary: '一个人，加上 AI，把产品从头做到尾：',

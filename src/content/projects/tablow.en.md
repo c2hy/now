@@ -89,7 +89,3 @@ Its features stay focused on recording and looking back: one tap to keep the tim
 **Do I need an account?** No. Tablow works offline and does not require an account. Records stay on the device by default.
 
 **Is Premium a subscription?** No. Premium is a one-time purchase. The free version includes up to 8 active trackers, today's entries, notes, history and the monthly calendar.
-
-## Related writing
-
-[Some Things Are Worth Remembering, But Not Necessarily Worth Improving](/notes/remember-not-improve)

@@ -56,7 +56,3 @@ translationKey: 'remember-not-improve'
 把事情记下来，不一定是为了考核自己。很多时候只是想留着，等很久以后回头看：这段时间的日子，到底是怎么过的。
 
 我现在留下的，是那天为什么没起来，那阵子为什么不想睡。不是一个没打上的勾。
-
-## 延伸阅读
-
-- [有些事情发生第一次的时候，人真的很善于说服自己](/zh/notes/the-first-time-we-convince-ourselves)

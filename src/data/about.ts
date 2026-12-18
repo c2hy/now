@@ -8,9 +8,10 @@ export const about = {
       {
         title: 'What I’m building',
         paragraphs: [
-          'There are three products at the moment. Yipa is an AI-native private journal: records are end-to-end encrypted—not even I can read what’s inside—so you can first feel safe writing down your honest self. If you’re willing, AI can then read those records and help you find what you might have missed.',
+          'Yipa is a bookshelf of good small works: light apps and small things I’ve made, each with its own page, open in a tap. This site is on the shelf too.',
+          'Ambered is a private journal. Records stay on your device; sync is optional and end-to-end encrypted, so you can write first and read it back by date or word. Everything is free, with no subscription.',
           'Huddle is a WeChat mini program. The more contacts we gather, the less we dare to post—precisely because the audience is the people who affect our real lives. It gives each relationship its own space, so everyday life gets shared with just the right people.',
-          'Tablow is a simple standalone app that answers “when did this last happen”: haircuts, filters, seeing a friend. One tap when it happens. Just enough features, so remembering never becomes a burden.',
+          'Tablow answers “when did this last happen”: haircuts, filters, seeing a friend. One tap when it happens. Christmas Tree Studio is a 3D tree designer you open in a browser and share as a link.',
         ],
       },
       {
@@ -38,9 +39,10 @@ export const about = {
       {
         title: '在做的东西',
         paragraphs: [
-          '现在手上有三个产品。Yipa 是一款 AI 原生的私人记录应用：数据端到端加密，连我自己也看不到里面写了什么，先让人放心把最真实的自己记下来；如果愿意，还可以让 AI 理解这些记录，帮忙发现可能被忽略的东西。',
+          'Yipa 现在是一个只收好作品的书架：我做的小作品、轻应用，每件都有自己的一页，点开就能看。这个网站也在架上。',
+          'Ambered 是一本私人的日常记录：先留在本机，同步可选且端到端加密，放心把日子写下来，再按日期或关键词找回去。全部功能免费，没有订阅。',
           '泡泡留言板是一个微信小程序。微信好友越来越多，能发的动态却越来越少——因为会看到的，恰恰是那些真的会影响我们现实生活的人。它给每段关系一个自己的空间，把生活分享给刚刚好的人。',
-          '橘小记是一个简单的单机小工具，回答“上次是什么时候”：理发、换滤芯、和朋友见面，发生时点一下就好。功能刚刚好，记住一件事，不必变成负担。',
+          '橘小记回答“上次是什么时候”：理发、换滤芯、和朋友见面，发生时点一下就好。圣诞树工作室是一个打开网页就能用的 3D 圣诞树设计器，做完用一条链接分享出去。',
         ],
       },
       {

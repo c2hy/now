@@ -36,7 +36,3 @@ translationKey: 'the-first-time-we-convince-ourselves'
 真正起作用的，往往不是某一条记录说了什么，而是过了一段时间，我发现同一件事又出现了。到那时候，我才有机会确认：原来这不是偶然。
 
 记录只能告诉我它又来了，不能告诉我为什么。为什么，还得另外去查。
-
-## 延伸阅读
-
-- [有些事情值得记住，但不一定值得改进](/zh/notes/remember-not-improve)

@@ -73,7 +73,3 @@ This site will probably become something similar. It will hold the products I ma
 Looking back later, I'll probably find a good number of these judgments were wrong. It took me more than a year to notice I'd taken a reasonable-sounding explanation for an understanding, and I'll likely do it again. I just hope I notice a little sooner next time.
 
 Answers change. The questions stay.
-
-## Related reading
-
-- [What Indie Development Has Taught Me](/notes/what-indie-development-taught-me)
