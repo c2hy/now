@@ -16,3 +16,7 @@ preview/*
 docs/*-2026-*.html
 docs/image-background-research-*/
 
+# 头像的本地工作产物（画布与渲染图），只留在本机，不随站点发布。
+/avatar.miora
+/avatar.png
+
